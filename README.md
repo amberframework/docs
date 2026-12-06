@@ -1,5 +1,10 @@
 # Introduction
 
+> [!CAUTION]
+> **These are the Amber 1.x docs, and Amber 1.x is hard deprecated.** 1.x no longer accepts changes; its final release is [v1.5.0](https://github.com/amberframework/amber/releases/tag/v1.5.0).
+>
+> Please use the **[Amber V2 documentation](https://amberframework.org/docs/v2)** instead. [Install Amber V2](https://amberframework.org/docs/v2/getting-started/installation), or [upgrade a 1.x app](https://github.com/amberframework/amber/blob/v2-dev/docs/migration-guide.md). The 1.x pages stay readable at [amberframework.org/docs/v1.5](https://amberframework.org/docs/v1.5).
+
 Amber is a web development framework written in the Crystal programming language. The framework implements the server-side MVC pattern using the object-oriented paradigm. Many of Amber's components and concepts will be familiar for developers with experience with other web frameworks like Phoenix, Ruby on Rails or Python's Django.
 
 ![Amber Framework](https://raw.githubusercontent.com/amberframework/site-assets/master/videos/amber-animated-logo.gif)
